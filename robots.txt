@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://allenhope.github.io/reliable-cash-buyers-philadelphia/sitemap.xml
+Sitemap: https://allen-hope.github.io/reliable-cash-buyers-philadelphia/sitemap.xml
